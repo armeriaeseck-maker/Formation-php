@@ -23,14 +23,14 @@ if (count($_POST) > 0) {
     <?php
     include('includes/navbar.php');
     ?>
-    
+
 
     <div class="container">
-    <h1>Page de login</h1>
+      <h1>Page de login</h1>
       <form action="login.php" method="post">
         <div class="form-group">
           <label for="exampleInputEmail1">Email</label>
-          <input required type="email" class="form-control" name="email" id="exampleInputEmail1" value="yvon@gmail.com" aria-describedby="emailHelp">
+          <input required type="email" class="form-control" name="email" id="exampleInputEmail1" value="ibrahima.11@hotmail.es" aria-describedby="emailHelp">
         </div>
         <div class="form-group">
           <label for="exampleInputPassword1">Password</label>

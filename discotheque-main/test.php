@@ -1,4 +1,4 @@
 <?php
-$s = "123"; 
-$hash = '$2y$10$fwkLRx6bpyY7QIqDO1EJKu43b9c3rL7DJuOqcqNIcBkrekvatZ0dK'; 
-echo password_verify($s,$hash); 
+$s = "123";
+$hash = '$2y$10$IM0JcYJvSbZO.HeduXc6r.SwIF1DByrZmjY6xp4VHqV.7EvC5DVIS';
+echo password_verify($s, $hash);
